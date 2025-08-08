@@ -1,0 +1,51 @@
+.mainPage{
+    width: 99%;
+    padding: 10px;
+}
+
+.searching{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: aliceblue;
+
+    input{
+        height: 30px;
+        width: 250px;
+        outline: none;
+        border: 2px solid thistle;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 15px;
+        background-color: lavender;
+    }
+
+    button{
+        width: 80px;
+        height: 35px;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+        font-weight: 500;
+        color: white;
+        background-color: mediumslateblue;
+        border: 2px solid slateblue;
+        transition: all 0.3s ease;
+    }
+
+    button:hover{
+        background-color: slateblue;
+        border: 2px solid deepskyblue;
+        transform: scale(1.1);
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+    }
+}
+
+.shownews{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
